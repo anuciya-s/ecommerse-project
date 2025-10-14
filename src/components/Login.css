@@ -1,0 +1,104 @@
+/* Add smooth fade-in animation for the login form */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.login-form {
+  animation: fadeIn 0.6s ease forwards;
+}
+
+/* Add subtle background gradient to login container */
+.login-container {
+  background: linear-gradient(135deg, #e0f0ff 0%, #f5f7fa 100%);
+}
+
+/* Input placeholders styling */
+.login-form input::placeholder {
+  color: #999;
+  font-style: italic;
+  transition: color 0.3s ease;
+}
+
+.login-form input:focus::placeholder {
+  color: #cce4ff;
+}
+
+/* Add subtle inner shadow on inputs */
+.login-form input[type="text"],
+.login-form input[type="password"] {
+  box-shadow: inset 0 2px 5px rgba(0, 123, 255, 0.1);
+}
+
+/* Add focus glow effect on inputs */
+.login-form input[type="text"]:focus,
+.login-form input[type="password"]:focus {
+  box-shadow: 0 0 8px 2px rgba(0, 123, 255, 0.3);
+}
+
+/* Button hover bounce effect */
+.login-form button:hover {
+  animation: bounce 0.3s;
+  background-color: #004a99;
+}
+
+@keyframes bounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-5px);
+  }
+}
+
+/* Responsive tweaks */
+@media (max-width: 480px) {
+  .login-form {
+    padding: 20px;
+    max-width: 100%;
+    border-radius: 0;
+    box-shadow: none;
+  }
+}
+
+/* Add a subtle separator line above extra-links */
+.login-form .extra-links {
+  position: relative;
+  padding-top: 15px;
+  margin-top: 25px;
+}
+
+.login-form .extra-links::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 60px;
+  height: 2px;
+  background-color: #007bff;
+  transform: translateX(-50%);
+  border-radius: 2px;
+}
+
+/* Add pointer cursor and subtle underline on extra-links anchors */
+.login-form .extra-links a {
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border-bottom: 1px solid transparent;
+}
+
+.login-form .extra-links a:hover {
+  border-bottom: 1px solid #007bff;
+}
+
+/* Add subtle drop shadow to the entire login container */
+.login-container {
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+  border-radius: 12px;
+}
